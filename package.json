@@ -1,0 +1,11 @@
+{
+  "name": "horizontechx-ecommerce",
+  "version": "1.0.0",
+  "scripts": {
+    "install-backend": "cd backend && npm install",
+    "install-frontend": "cd frontend && echo 'No deps needed'",
+    "install-all": "npm run install-backend",
+    "start-backend": "cd backend && npm start",
+    "start": "npm run start-backend"
+  }
+}
